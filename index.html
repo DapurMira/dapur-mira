@@ -148,7 +148,17 @@
   </script>
 
   <!-- Aplikasi Lengkap Dapur Mira (JSX dikompilasi langsung oleh Babel Standalone) -->
-  <script type="text/babel" data-presets="react">
+  <script>
+  try {
+    var cfg = localStorage.getItem('dapurmira_v2_supabase_cfg');
+    if (!cfg || !JSON.parse(cfg).url) {
+      localStorage.setItem('dapurmira_v2_supabase_cfg', JSON.stringify({
+        url: 'https://adnsljrkdslmoefdqgj.supabase.co',
+        anonKey: 'sb_publishable_CSt-O0Fg9Hv_Ig2qDp8tow_T6nQKson'
+      }));
+    }
+  } catch (e) {}
+  </script><script type="text/babel" data-presets="react">
     const {
       useState, useEffect, useMemo, useCallback, useRef, createContext, useContext
     } = React;
