@@ -1,1 +1,24 @@
-
+{
+  "name": "Dapur Mira",
+  "short_name": "Dapur Mira",
+  "description": "Dapur Mira — Fresh Taste. Happy Moments. Pesan aneka es jus buah asli, minuman botol dingin, dan es lilin mulai Rp1.000.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF5",
+  "theme_color": "#FF6B1A",
+  "id": "dapur-mira",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
