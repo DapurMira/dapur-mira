@@ -96,6 +96,11 @@
     }
   </style>
   <link rel="manifest" href="/manifest.json">
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js'));
+}
+</script>
 </head>
 <body>
   <!-- Root mount dengan Splash Screen langsung agar tidak pernah tampil putih kosong -->
