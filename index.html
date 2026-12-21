@@ -103,6 +103,32 @@ if ('serviceWorker' in navigator) {
 </script>
 </head>
 <body>
+  <!-- Tombol Musik Latar Dapur Mira -->
+<audio id="bg-music" loop preload="none">
+  <source src="/musik.mp3" type="audio/mpeg">
+</audio>
+<button id="music-toggle" onclick="toggleBgMusic()" style="position:fixed;bottom:86px;right:16px;z-index:9999;width:44px;height:44px;border-radius:9999px;background:linear-gradient(135deg,#FF6B1A,#7C3AED);color:#fff;border:2px solid #fff;box-shadow:0 8px 20px rgba(255,107,26,0.35);display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:18px;" title="Musik Latar">
+  🎵
+</button>
+<script>
+  (function () {
+    var audio = document.getElementById('bg-music');
+    var btn = document.getElementById('music-toggle');
+    window.toggleBgMusic = function () {
+      if (audio.paused) {
+        audio.volume = 0.35;
+        audio.play().then(function () {
+          btn.textContent = '⏸️';
+        }).catch(function () {
+          alert('Musik belum bisa diputar. Pastikan file /musik.mp3 sudah terunggah di GitHub.');
+        });
+      } else {
+        audio.pause();
+        btn.textContent = '🎵';
+      }
+    };
+  })();
+</script>
   <!-- Root mount dengan Splash Screen langsung agar tidak pernah tampil putih kosong -->
   <div id="root">
     <div class="dm-splash">
